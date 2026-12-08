@@ -1,4 +1,4 @@
-FROM python:3.12-alpine@sha256:e6dae589c1c05976188fd3bd019afd091445fc533ed2ea29001beddc7368a9c8 AS app
+FROM python:3.12-alpine3.24@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89 AS app
 ARG BUILD_REVISION=development
 LABEL org.opencontainers.image.source="https://github.com/3115a083/obsidian-mcp" \
       org.opencontainers.image.version="2.2.1" \
